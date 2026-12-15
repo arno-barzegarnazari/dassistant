@@ -7,7 +7,7 @@ an exercise and useful links. You check it, and only then it emails the result. 
 
 AUA, Natural Language Processing, individual bonus homework. Author: **Arno Barzegarnazari**
 
-- Demo video: **[LINK]**
+- Demo video: **[Here](https://drive.google.com/drive/folders/1IHDkAgLzRstwqPLPG_N1NUWwM073gT-R)**
 - Design report: `docs/` · Sample package: `examples/sample_output.md` · Test results: `eval/results.md`
 
 ## How it works
