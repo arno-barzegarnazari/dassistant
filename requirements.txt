@@ -1,0 +1,6 @@
+python-telegram-bot>=22.5,<23
+PyMuPDF>=1.26
+python-pptx>=1.0
+httpx>=0.28
+ddgs>=9.6
+python-dotenv>=1.0
