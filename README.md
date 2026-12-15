@@ -102,7 +102,7 @@ tools/mailer.py      email      tools/trace.py  logs      tools/pdf.py  PDF desi
 
 ## Sources and AI use
 
-- Built with help from an AI assistant (Claude). I compared three claims with the slides and read the abstracts of two links to check the bot's descriptions.
+- The code was written with an AI assistant (Claude), which also helped draft the report. I set up, ran and tested the system, compared three claims with the slides and read the abstracts of two links to check the bot's descriptions.
 - Inspiration: [ArmLLM agents materials](https://github.com/osoblanco/ArmLLM/tree/main/2025/Agents)
 - Libraries: python-telegram-bot, PyMuPDF, python-pptx, httpx, ddgs, python-dotenv, llama.cpp
 - Model: Gemma 3 by Google (Gemma Terms of Use). Fonts: Noto Sans, Noto Sans Armenian (SIL Open Font License)
